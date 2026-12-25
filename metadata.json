@@ -1,0 +1,6 @@
+{
+  "name": "J72",
+  "description": "Clean offline file manager, PDF reader, creator, editor, and all-in-one PDF toolbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

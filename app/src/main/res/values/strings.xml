@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">J72</string>
+    <string name="nav_all_files">All files</string>
+    <string name="nav_recent">Recent</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_tools">Tools</string>
+    <string name="empty_files_message">You don\'t have any files yet</string>
+    <string name="action_import_files">Import files</string>
+    <string name="action_image_to_pdf">Image to PDF</string>
+    <string name="action_folder">Folder</string>
+    <string name="action_create_pdf">Create PDF</string>
+    <string name="action_scan">Scan</string>
+    <string name="label_recently_added">Recently added</string>
+    <string name="cat_all">All</string>
+    <string name="cat_pdf">PDF</string>
+    <string name="cat_word">Word</string>
+    <string name="cat_excel">Excel</string>
+    <string name="cat_ppt">PPT</string>
+    <string name="no_signatures_title">No signatures yet</string>
+    <string name="no_signatures_subtitle">Create one to sign.</string>
+    <string name="create_signature_cta">+ Create signature</string>
+</resources>
